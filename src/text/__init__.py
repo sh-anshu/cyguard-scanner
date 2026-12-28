@@ -1,0 +1,1 @@
+"""CyGuard text package."""
